@@ -33,9 +33,9 @@
   {
     "objectID": "resume.html",
     "href": "resume.html",
-    "title": "Isaac Newtons’s CV",
+    "title": "Ian Miller",
     "section": "",
-    "text": "Physicist, Mathematician, Cambridge professor.\n\nisaac@applesdofall.org | My wikipedia page\n\n\n\nStanding on the shoulders of giants\n\n\nLaws of motion, gravitation, minting coins, disliking Robert Hooke\n\n\n\nCooling, power series, optics, alchemy, planetary motions, apples.\n\n\n\n\n1654-1660 The King’s School, Grantham.\nJune 1661 - now Trinity College, Cambridge\n\nSizar\n\n1667 - death Trinity College, Cambridge\n\nFellow\n\n\n\n\n2012 President, Royal Society, London, UK\nAssociate, French Academy of Science, Paris, France\n\n\n\n\n\n\n1669 Newton Sir I, De analysi per æquationes numero terminorum infinitas.\n1669 Lectiones opticæ.\netc. etc. etc.\n\n\n\n2012 Infinitesimal calculus for solutions to physics problems, SMBC patent 001\n\n\n\n\n1600 Royal Mint, London\n\nWarden\nMinted coins\n\n1600 Lucasian professor of Mathematics, Cambridge University"
+    "text": "Business Analytics student at Brigham Young University–Idaho with hands-on experience in IT support, infrastructure, systems administration, and business technology."
   },
   {
     "objectID": "resume.html#currently",
@@ -47,9 +47,9 @@
   {
     "objectID": "resume.html#education",
     "href": "resume.html#education",
-    "title": "Isaac Newtons’s CV",
-    "section": "",
-    "text": "1654-1660 The King’s School, Grantham.\nJune 1661 - now Trinity College, Cambridge\n\nSizar\n\n1667 - death Trinity College, Cambridge\n\nFellow"
+    "title": "Ian Miller",
+    "section": "Education",
+    "text": "Education\nBrigham Young University–Idaho\nBachelor of Science in Business Analytics\nExpected graduation: July 2027"
   },
   {
     "objectID": "resume.html#awards",
@@ -363,5 +363,40 @@
       "Story Telling",
       "Project 3"
     ]
+  },
+  {
+    "objectID": "resume.html#professional-summary",
+    "href": "resume.html#professional-summary",
+    "title": "Ian Miller",
+    "section": "",
+    "text": "Business Analytics student at Brigham Young University–Idaho with hands-on experience in IT support, infrastructure, systems administration, and business technology."
+  },
+  {
+    "objectID": "resume.html#professional-experience",
+    "href": "resume.html#professional-experience",
+    "title": "Ian Miller",
+    "section": "Professional Experience",
+    "text": "Professional Experience\n\nClassroom Technology — BYU-Idaho\nInformation Technology Specialist\n\nSupport and maintain technology across 200+ classrooms.\nTroubleshoot hardware, software, networking, and audiovisual systems.\nSupport Crestron, Epson, Panasonic, and network-connected devices."
+  },
+  {
+    "objectID": "resume.html#technical-skills",
+    "href": "resume.html#technical-skills",
+    "title": "Ian Miller",
+    "section": "Technical Skills",
+    "text": "Technical Skills\n\nLinux and Windows administration\nDocker and virtualization\nAWS cloud infrastructure\nSQL and relational databases\nPython, Excel, and Power BI\nGit and GitHub\nNetworking and remote system administration"
+  },
+  {
+    "objectID": "resume.html#personal-projects",
+    "href": "resume.html#personal-projects",
+    "title": "Ian Miller",
+    "section": "Personal Projects",
+    "text": "Personal Projects\n\nHome Server and Infrastructure Lab\n\nRepurposed a 2018 MacBook Pro as an Ubuntu Linux server.\nConfigured SSH, Docker, and Tailscale for remote administration.\nDeployed and maintained dedicated game servers.\nDeveloped practical experience with networking, server administration, and troubleshooting."
+  },
+  {
+    "objectID": "resume.html#career-interests",
+    "href": "resume.html#career-interests",
+    "title": "Ian Miller",
+    "section": "Career Interests",
+    "text": "Career Interests\n\nIT infrastructure\nSystems administration\nCloud operations\nBusiness systems\nInformation technology management"
   }
 ]
